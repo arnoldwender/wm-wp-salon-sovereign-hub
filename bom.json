@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-16T23:30:00Z",
+    "component": {
+      "type": "application",
+      "name": "wm-salon-sovereign-hub",
+      "version": "1.2.6",
+      "description": "Booth rental (Stuhlmiete) revenue split calculator in whole cents and local INCI ingredient checker for hair salons.",
+      "supplier": {
+        "name": "Arnold Wender",
+        "url": [
+          "https://arnoldwender.com"
+        ],
+        "contact": [
+          {
+            "name": "Arnold Wender",
+            "email": "mail@arnoldwender.com"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:wordpress/wm-salon-sovereign-hub@1.2.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b4505f1308e86bb3d122e0067071650cd82c73c21b8be95f35b99af2bcff3705"
+        }
+      ]
+    }
+  },
+  "components": []
+}

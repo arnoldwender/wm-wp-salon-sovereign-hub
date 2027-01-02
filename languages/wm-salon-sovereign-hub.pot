@@ -1,0 +1,297 @@
+# Copyright (C) 2027 Arnold Wender
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2027-01-02T09:05:07+00:00\n"
+"Project-Id-Version: WM Salon Sovereign Hub 1.2.6\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wm-salon-sovereign-hub\n"
+"X-Domain: wm-salon-sovereign-hub\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: wm-salon-sovereign-hub.php:3
+msgid "WM Salon Sovereign Hub"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wm-salon-sovereign-hub.php:4
+msgid "https://arnoldwender.com/wordpress-plugins/wm-salon-sovereign-hub/"
+msgstr ""
+
+#. Description of the plugin
+#: wm-salon-sovereign-hub.php:5
+msgid "Zwei Rechner für Friseursalons: Umsatzaufteilung bei Stuhlmiete (Salon / selbstständiger Stylist) und lokaler INCI-Inhaltsstoff-Prüfer, als Shortcode, REST-Route und WP-CLI-Befehl."
+msgstr ""
+
+#. Author of the plugin
+#: wm-salon-sovereign-hub.php:9
+msgid "Arnold Wender"
+msgstr ""
+
+#. Author URI of the plugin
+#: wm-salon-sovereign-hub.php:10
+msgid "https://arnoldwender.com"
+msgstr ""
+
+#: includes/class-salon-integrations.php:51
+msgid "Plugin-Optionen und Rate-Limit-Transients beim Deinstallieren löschen."
+msgstr ""
+
+#: includes/class-salon-integrations.php:62
+msgid "WM Salon Sovereign Hub — Deinstallation"
+msgstr ""
+
+#: includes/class-salon-integrations.php:77
+msgid "Optionen und Rate-Limit-Transients beim Deinstallieren des Plugins endgültig löschen (standardmäßig deaktiviert)."
+msgstr ""
+
+#: includes/class-salon-integrations.php:95
+msgid "WM Salon Kennzahlen"
+msgstr ""
+
+#: includes/class-salon-integrations.php:130
+msgid "WM Salon Kennzahl"
+msgstr ""
+
+#: includes/class-salon-integrations.php:137
+msgid "Kennzahl-Schlüssel"
+msgstr ""
+
+#: includes/class-salon-integrations.php:141
+msgid "Bruttoumsatz (€)"
+msgstr ""
+
+#: includes/class-salon-integrations.php:145
+msgid "Salon-Anteil (0–1)"
+msgstr ""
+
+#: includes/class-salon-integrations.php:149
+msgid "Feste Miete (€)"
+msgstr ""
+
+#: includes/class-salon-rest-controller.php:51
+#: includes/class-salon-rest-controller.php:65
+msgid "Zu viele Anfragen. Bitte in einer Minute erneut versuchen."
+msgstr ""
+
+#. translators: %s: parameter name.
+#: includes/class-salon-rest-controller.php:152
+#, php-format
+msgid "%s fehlt."
+msgstr ""
+
+#. translators: 1: parameter name, 2: minimum, 3: maximum.
+#: includes/class-salon-rest-controller.php:165
+#, php-format
+msgid "%1$s muss eine Zahl zwischen %2$s und %3$s sein."
+msgstr ""
+
+#: includes/class-salon-rest-controller.php:175
+msgid "Die Beträge können nicht berechnet werden."
+msgstr ""
+
+#: includes/class-salon-rest-controller.php:198
+msgid "inci muss ein Text sein."
+msgstr ""
+
+#: includes/class-salon-rest-controller.php:201
+msgid "Die Inhaltsstoffliste überschreitet die zulässige Länge."
+msgstr ""
+
+#: includes/class-salon-rest-controller.php:207
+msgid "Die Liste enthält keinen Inhaltsstoff."
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:132
+#: includes/class-salon-shortcodes.php:133
+#: blocks-src/index.js:19
+msgid "Stuhlmiete-Rechner"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:134
+msgid "Berechnet die Umsatzaufteilung zwischen Saloninhaber und selbstständigem Stylisten. Der Rechner prüft nicht, ob die Stuhlmiete sozialversicherungsrechtlich als Selbstständigkeit gilt."
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:136
+msgid "Bruttoumsatz des Stylisten (€ inkl. MwSt.)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:137
+msgid "Umsatzbeteiligung Salon (%)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:138
+msgid "Feste Stuhlmiete im selben Zeitraum (€)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:139
+msgid "Aufteilung berechnen"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:152
+msgid "Ergebnis"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:154
+msgid "Bitte gültige Beträge und eine Beteiligung zwischen 0 und 100 % eingeben."
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:156
+msgid "Abrechnungsergebnis"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:158
+msgid "Salon-Anteil (brutto)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:159
+msgid "Auszahlung Stylist (brutto)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:160
+msgid "Enthaltene MwSt. (19 %)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:161
+msgid "Netto-Umsatz"
+msgstr ""
+
+#. translators: %s: amount in euros.
+#: includes/class-salon-shortcodes.php:167
+#, php-format
+msgid "Der Salon-Anteil übersteigt den Umsatz um %s; die Auszahlung an den Stylisten ist 0."
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:192
+msgid "INCI-Prüfer"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:193
+msgid "Lokaler INCI-Inhaltsstoff-Prüfer"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:194
+msgid "Prüft eine Inhaltsstoffliste auf dieser Website, ohne externe Anfrage, gegen eine feste Stoffliste: 5 Sulfate, 6 Silikone, 5 Parabene und 8 Duftstoff-Allergene (u. a. Limonene, Linalool, Citral). Stoffe außerhalb dieser Liste werden nicht erkannt; ob und ab welcher Konzentration ein Stoff zu deklarieren ist, prüft der Rechner nicht."
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:196
+msgid "INCI-Inhaltsstoffe (durch Komma, Semikolon oder Zeilenumbruch getrennt)"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:197
+msgid "INCI analysieren"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:202
+msgid "INCI-Ergebnis"
+msgstr ""
+
+#: includes/class-salon-shortcodes.php:204
+msgid "Die Liste enthält keinen Inhaltsstoff; es gibt kein Ergebnis."
+msgstr ""
+
+#. translators: %d: number of ingredients recognised in the list.
+#: includes/class-salon-shortcodes.php:210
+#, php-format
+msgid "%d Inhaltsstoff erkannt"
+msgid_plural "%d Inhaltsstoffe erkannt"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-salon-shortcodes.php:214
+msgid "Clean-Score"
+msgstr ""
+
+#. translators: %s: comma-separated allergen names.
+#: includes/class-salon-shortcodes.php:224
+#, php-format
+msgid "Duftstoff-Allergene aus der Liste: %s"
+msgstr ""
+
+#. translators: %s: action name.
+#: includes/class-salon-spoke-adapter.php:130
+#, php-format
+msgid "Unbekannte Spoke-Aktion \"%s\"."
+msgstr ""
+
+#: includes/class-salon-spoke-adapter.php:154
+msgid "Stuhlmiete-Rechner und INCI-Prüfer liefern die erwarteten Werte."
+msgstr ""
+
+#: includes/class-salon-spoke-adapter.php:155
+msgid "Selbsttest fehlgeschlagen: ein Rechner liefert abweichende Werte."
+msgstr ""
+
+#: blocks-src/index.js:20
+msgid "Berechnet die Umsatzaufteilung zwischen Saloninhaber und selbstständigem Stylisten."
+msgstr ""
+
+#: blocks-src/index.js:43
+msgid "Lokaler INCI-Prüfer"
+msgstr ""
+
+#: blocks-src/index.js:44
+msgid "Prüft Kosmetik-Inhaltsstofflisten lokal ohne externe Anfragen gegen eine feste Stoffliste."
+msgstr ""
+
+#: blocks/salon-inci-checker/block.json
+msgctxt "block title"
+msgid "Lokaler INCI-Prüfer"
+msgstr ""
+
+#: blocks/salon-inci-checker/block.json
+msgctxt "block description"
+msgid "Prüft Kosmetik-Inhaltsstofflisten lokal ohne externe Anfragen gegen eine feste Stoffliste."
+msgstr ""
+
+#: blocks/salon-inci-checker/block.json
+msgctxt "block keyword"
+msgid "inci"
+msgstr ""
+
+#: blocks/salon-inci-checker/block.json
+#: blocks/salon-stuhlmiete/block.json
+msgctxt "block keyword"
+msgid "salon"
+msgstr ""
+
+#: blocks/salon-inci-checker/block.json
+msgctxt "block keyword"
+msgid "allergene"
+msgstr ""
+
+#: blocks/salon-inci-checker/block.json
+msgctxt "block keyword"
+msgid "kosmetik"
+msgstr ""
+
+#: blocks/salon-stuhlmiete/block.json
+msgctxt "block title"
+msgid "Stuhlmiete-Rechner"
+msgstr ""
+
+#: blocks/salon-stuhlmiete/block.json
+msgctxt "block description"
+msgid "Berechnet die Umsatzaufteilung zwischen Saloninhaber und selbstständigem Stylisten."
+msgstr ""
+
+#: blocks/salon-stuhlmiete/block.json
+msgctxt "block keyword"
+msgid "stuhlmiete"
+msgstr ""
+
+#: blocks/salon-stuhlmiete/block.json
+msgctxt "block keyword"
+msgid "friseur"
+msgstr ""
+
+#: blocks/salon-stuhlmiete/block.json
+msgctxt "block keyword"
+msgid "rechner"
+msgstr ""
